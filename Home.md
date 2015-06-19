@@ -2,13 +2,13 @@
 
 Welcome to the BotBot wiki! 
 
-BotBot is a bot written by @myhandsaretypingwords that can be used to create other bots using it's programming language which is based on a system of regexes. This wiki exists to help you get started with BotBot and hopefully inspire you with some examples.
+BotBot is a bot written by @myhandsaretypingwords that can be used to create other bots using its programming language which is based on a system of regexes. This wiki exists to help you get started with BotBot and hopefully inspire you with some examples.
 
 ***
 When you use BotBot you must be aware of a couple of things. 
 - The project is quite young, so there are lots of features that don't exist that we would love to have.
 - Due to the nature of the programming language there are some limitations on what you can do. 
 - You cannot interact with BotBot from a bot that has been created by BotBot.
-- If you send a certain number of messages in a certain time span, your bot will be killed.
+- If you send a certain number of messages in a certain time span, your bot will be paused to prevent spam.
 
-If you feel that BotBot cannot do some of the things that you need or that the limitations are too strict, then you will have to write your own bot using a "real" programming language. You can find a python api [here](https://github.com/jedevc/euphoria-python) if you want it.
+If you feel that BotBot cannot do some of the things that you need or that the limitations are too strict, then you will have to write your own bot using a "real" programming language. You can find a Python API [here](https://github.com/jedevc/euphoria-python) if you want it.
