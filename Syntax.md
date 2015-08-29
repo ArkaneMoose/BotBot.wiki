@@ -1,24 +1,18 @@
-All BotBot code should follow this format. 
+All BotBot code should follow this format.
 
-There should be a regex followed by a `->` followed by a response for when a message matches that regex. For example,  
-`^hi$ -> Hello, there.`
+BotBot code is made up of *statements* separated by semicolons `;`.  
+Statements are composed of a *[[regular expression|Regular expressions]]* (also known as a *regex*), followed by an arrow `->`, followed by a *[[response|Responses]]*.
 
-(What's a regex? Think of it as pattern matching on steroids. Check out a tutorial and reference [here](http://www.regular-expressions.info/).)
+BotBot is tolerant with whitespace. You may include any amount of whitespace before and after arrows and after semicolons, and BotBot will ignore it.
 
-To have multiple regex-reply lines, then simply separate each one with a semicolon.  
-`^hi$ -> Hi.; ^hello$ -> Hello.`
-
-# Responses
-A response can be formatted in one of three ways:
-- `Normal Response`
-- `[List, of, responses, from, which, to, randomly, choose]`
-- `{Multiple, responses, to, a, single, message}`
-
-These response methods can also be nested like so (will send either a or b and c):  
-`[a, {b, c}]`
-
-Arguments can even be left out. Simply use an empty string as the response, and no message will be displayed. This can be useful in lists; for example, `[Lorem ipsum,,,]` would display "Lorem ipsum" in response to the trigger only 1/4 of the time.
-
-# Specials
-You can use `(sender)` in the response to include the name of the sender of the message that you are replying to.
-If you use `(@sender)` the name of the sender will have an "@" in front.
+# Examples
+```
+^hi$ -> Hello, there.
+```
+*For any message matching exactly "hi", respond with "Hello, there."*
+***
+```
+^hi$ -> Hi, there.;
+^hello$ -> Hello, there.
+```
+*Responds to any message matching exactly "hi" with "Hi, there." and to any message matching exactly "hello" with "Hello, there."*
