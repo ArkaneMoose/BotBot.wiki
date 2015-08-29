@@ -1,6 +1,6 @@
 # Features
 
-BotBot has a few features that are supported by all bots out-of-the-box.
+Bots created with BotBot have a few features that are supported out-of-the-box.
 
 Bots created with BotBot respond to the following commands, but their responses can be overridden by creating a [[statement|Syntax]] that responds to these commands with a different response.
 - `!ping`
