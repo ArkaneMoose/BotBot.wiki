@@ -3,6 +3,8 @@ All BotBot code should follow this format.
 There should be a regex followed by a `->` followed by a response for when a message matches that regex. For example,  
 `^hi$ -> Hello, there.`
 
+(What's a regex? Think of it as pattern matching on steroids. Check out a tutorial and reference [here](http://www.regular-expressions.info/).)
+
 To have multiple regex-reply lines, then simply separate each one with a semicolon.  
 `^hi$ -> Hi.; ^hello$ -> Hello.`
 
