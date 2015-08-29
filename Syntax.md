@@ -1,5 +1,10 @@
 All BotBot code should follow this format.
 
+BotBot code must be preceded by a short header consisting of the following:  
+`!createbot &roomname @BotName `  
+This will create a bot with the name BotName (capped to 36 characters and cannot include spaces) in the room &roomname.
+&roomname may be omitted to create a bot in the room in which BotBot is located.
+
 BotBot code is made up of *statements* separated by semicolons `;`.  
 Statements are composed of a *[[regular expression|Regular expressions]]* (also known as a *regex*), followed by an arrow `->`, followed by a *[[response|Responses]]*.
 
