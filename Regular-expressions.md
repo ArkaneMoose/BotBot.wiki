@@ -32,4 +32,4 @@ Additionally, the Python documentation [here](https://docs.python.org/3/library/
 BotBot uses the Python regex engine for regex parsing and matching.
 
 BotBot regexes use only the flag [`re.IGNORECASE`](https://docs.python.org/3/library/re.html#re.IGNORECASE).  
-`re.UNICODE` is redundant in Python 3, as matches are Unicode by default (see the [documentation](https://docs.python.org/3/library/re.html#re.ASCII)).
+BotBot regexes do not use the flag `re.UNICODE` because this flag is redundant in Python 3, as matches are Unicode by default (see the [documentation](https://docs.python.org/3/library/re.html#re.ASCII)).
