@@ -8,9 +8,9 @@ Bots created with BotBot respond to the following commands, but their responses 
 - `!help @BotName`
 
 Bots created with BotBot are forced to respond to the following commands in a specific way.
-- `!pause @BotName`
-- `!restore @BotName`
-- `!kill @BotName`
+- `!pause @BotName`: Puts the bot into an inactive state where it does not respond to triggers until the `!restore @BotName` command is used.
+- `!restore @BotName`: Puts the bot back into an active state after the `!pause @BotName` command has been used.
+- `!kill @BotName`: Deletes the bot.
 
 # Restrictions
 
