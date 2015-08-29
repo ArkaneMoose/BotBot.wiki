@@ -1,7 +1,7 @@
 BotBot supports a set of commands, mainly used for maintenance.
 - `!createbot`: Creates a bot. See the [["Syntax" page|Syntax]] for details.
 - `!list @BotBot`: Lists all bots created with BotBot.
-- `!sendbot &roomname @BotName: Sends the bot with @BotName to &roomname. If there are multiple bots with name @BotName, you will be prompted to choose the one you want to send.
+- `!sendbot &roomname @BotName`: Sends the bot with @BotName to &roomname. If there are multiple bots with name @BotName, you will be prompted to choose the one you want to send.
 - `!killall @BotBot`: Kills all bots created with BotBot.
 - `!save @BotBot`: Takes a snapshot of BotBot's state so that all of its bots can be restored at a later time using the `!load @BotBot` command.
 - `!load @BotBot`: Loads a snapshot of BotBot's state that was previously saved using the `!save @BotBot` command. The snapshot filename or the word `latest` is specified after `!load @BotBot` to indicate which snapshot to load.
