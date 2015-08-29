@@ -3,7 +3,7 @@ All BotBot code should follow this format.
 ***
 BotBot code must be preceded by a short header consisting of the following:  
 `!createbot &roomname @BotName`  
-This will create a bot with the name BotName (capped to 36 characters and cannot include spaces) in the room &roomname.
+This will create a bot with the name BotName (capped to 36 characters and cannot include spaces) in the room &roomname that is subject to the [[bot specifications|Bot specifications]].
 &roomname may be omitted to create a bot in the room in which BotBot is located.
 
 ***
