@@ -1,6 +1,6 @@
-What's a regex? Think of it as pattern matching on steroids.
+What's a regular expression? Think of it as pattern matching on steroids.
 
-BotBot uses regexes so that bot developers can use powerful pattern matching functionality without needing to create their own dedicated bots.
+BotBot uses regular expressions (a.k.a. regexes) so that bot developers can use powerful pattern matching functionality without needing to create their own dedicated bots.
 
 BotBot's regexes are case-insensitive. This means that, for example, a regex `foo` will also match the string `FOO`.
 
