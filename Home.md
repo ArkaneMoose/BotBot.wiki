@@ -1,5 +1,3 @@
-#BotBot Wiki
-
 Welcome to the BotBot wiki! 
 
 BotBot is a bot written by @myhandsaretypingwords that can be used to create other bots using its programming language which is based on a system of regexes. This wiki exists to help you get started with BotBot and hopefully inspire you with some examples.
