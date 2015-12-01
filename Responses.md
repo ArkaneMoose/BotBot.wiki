@@ -65,8 +65,7 @@ In this sample code, any sent message (matched by `^`, which is a line start anc
 
 A bot may send the `!nick` command to attempt to change its nickname.
 
-The syntax is as follows:  
-`!nick DesiredNickname`
+The syntax is: `!nick DesiredNickname`
 
 This nickname *can* contain spaces, as opposed to the nickname used when creating the bot, which cannot contain spaces.
 
