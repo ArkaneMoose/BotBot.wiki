@@ -48,3 +48,30 @@ The receiving bot will see the message as if it was sent by a Euphoria user, and
 Replies appear as top-level threads in Euphoria.
 
 Note that during inter-bot communication, the `(sender)`, `(@sender)`, and `(room)` fields are preserved, meaning that those fields correspond to the Euphoria user who initiated the inter-bot communication, not the bot.
+
+# Control flow using `!break`
+
+For now, bots support only the control flow mechanism `!break`, which stops a bot from sending any more messages for a response after the `!break` command is issued.
+
+For example, observe the following sample code.
+```
+ignore -> !break;
+^ -> Lorem ipsum
+```
+
+In this sample code, any sent message (matched by `^`, which is a line start anchor) will trigger the bot to reply with "Lorem ipsum" **unless the message contains the word "ignore"**. If a message contains the word "ignore", the bot sends the `!break` command, thereby suppressing any future output for that command, including the "Lorem ipsum" message that would have otherwise been displayed.
+
+# Changing nicknames
+
+A bot may send the `!nick` command to attempt to change its nickname.
+
+The syntax is as follows:  
+`!nick DesiredNickname`
+
+This nickname *can* contain spaces, as opposed to the nickname used when creating the bot, which cannot contain spaces.
+
+**Do not use the @-mention syntax for the `!nick` command.**  
+To change a bot's name to "TestBot", that bot must send `!nick TestBot`, **not** `!nick @TestBot`.
+
+Note that if the nickname of a bot is changed in this way, BotBot system commands will use the nickname set by this command rather than the nickname that the bot initially used.  
+For example, if a bot is created with the nickname "OldNickname", but it sends the command `!nick New Nickname` to change its name to "New Nickname", the bot must be killed with the command `!kill @NewNickname`.
