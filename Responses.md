@@ -37,6 +37,11 @@ For example, if user "my hands are typing words" sends a message that triggers a
 Additionally, if you use the token `(room)` in the response, it will be replaced with the room from which the message to which your bot is currently replying was sent.  
 For example, if a user sends a message from room &bots that triggers a bot who is coded to respond with `(room)`, that bot will reply with the message, "bots". This can easily be changed to include an "&" simply by using `&(room)`.
 
+Other special tokens include:
+- `(uptimeutc)`: The time when the bot was started, in UTC.
+- `(uptime)`: How long the bot has been running.
+- `(uuid)`: The bot's UUID, used for identifying the bot on the BotBot server.
+
 # Inter-bot communication
 
 Bots can silently communicate with each other, even through different rooms, using inter-bot communication. This is done by having your bot send a message with the syntax, `!to @DestinationBotName &destinationroomname Lorem ipsum`.  
