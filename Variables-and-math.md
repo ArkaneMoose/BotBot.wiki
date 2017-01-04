@@ -39,7 +39,9 @@ As of v0.5, BotBot now supports a limited subset of Python, allowing bots to per
 
 This uses the new-style variable syntax, as in `${1 + 2}`, and is quite powerful compared to other BotBot features.
 
-**Please note:** If a closing curly bracket `}` or backslash `\` is used in your expression, it must be escaped with a backslash, as in `\}` or `\\`.
+**Please note:** As mentioned above, `${math}` expressions are parsed at compile-time. This means that you cannot construct a `${math}` expression dynamically. You also cannot nest expressions, as in `${math ${more math\}}`. If you need to evaluate a `${math}` expression at runtime (e.g. from user input), you can use the `eval` function, as in `eval('1 + 2')`.
+
+**Also note:** If a closing curly bracket `}` or backslash `\` is used in your expression, it must be escaped with a backslash, as in `\}` or `\\`.
 
 You can use the following Python features to construct a dynamic math expression.
 
