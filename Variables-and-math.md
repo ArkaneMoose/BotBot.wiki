@@ -2,7 +2,7 @@
 
 As of v0.4, BotBot now supports user-created variables!
 
-All user-created variables are stored as strings.
+**All user-created variables are stored as strings.**
 
 To set a variable, use either of the following two formats:
 
