@@ -51,19 +51,22 @@ Please note that most variables are strings, and so must be converted to numeric
 
 Variable name  | Description
 ---------------|-----------------------------------------------------------------------------------------------
-`sender`       | Nickname of the person who sent the message that triggered a response from your bot.
+`sender`       | Nickname of the person who sent the message that triggered a response from the bot.
 `@sender`      | @-mention for the sender.
 `atsender`     | Alias for `@sender`, since it cannot be used directly as a variable in the new syntax in v0.5.
-`self`         | Current nickname of your bot.
-`@self`        | @-mention for your bot.
+`self`         | Current nickname of the bot.
+`@self`        | @-mention for the bot.
 `atself`       | Alias for `@self`.
+`creator`      | Nickname of the person who created the bot.
+`@creator`     | @-mention for the creator.
+`atcreator`    | Alias for `@creator`.
 `room`         | The room in which the trigger message was sent, without the preceding ampersand `&`.
-`uptimeutc`    | The time at which your bot started listening for messages, as a UTC timestamp.
-`uptime`       | The amount of time for which your bot has up, in days, hours, minutes, and seconds.
-`uuid`         | The unique identifier for your bot, assigned at creation of your bot.
+`uptimeutc`    | The time at which the bot started listening for messages, as a UTC timestamp.
+`uptime`       | The amount of time for which the bot has up, in days, hours, minutes, and seconds.
+`uuid`         | The unique identifier for the bot, assigned at creation of the bot.
 `variables`    | A `dict` containing all variables; useful for referring to variables with unusual names.
 `groups`       | A `list` of capturing groups in the regex. `groups[0]` refers to the whole match.
-User variables | Any variables by your bot created with the `!var` command, as strings.
+User variables | Any variables by the bot created with the `!var` command, as strings.
 
 ## Functions
 
