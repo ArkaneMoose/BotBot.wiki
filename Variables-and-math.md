@@ -110,6 +110,18 @@ Please note that access to attributes starting with an underscore `_` or with `f
 
 If you find a way to "break out" and access something you should not be able to access, please let me know by filing a [new issue](https://github.com/ArkaneMoose/BotBot/issues/new) on GitHub with example code that is able to exploit the vulnerability.
 
+# Initialization trigger
+
+As of v0.5.2, BotBot has an initialization trigger that gives your bot a chance to initialize variables when it starts up. This initialization trigger is the invalid regular expression `(+init)`, which is special-cased in the BotBot code to run on the bot's creation.
+
+For example:
+* `(+init) -> Hello, world!`
+  When the bot is created, it will send the message, "Hello, world!"
+* `(+init) -> !var initialized = yes`
+  When the bot is created, it will set the variable `initialized` to the string value `'yes'`.
+* `(+init) -> {Hello\, world!, !var initialized = yes}`
+  When the bot is created, it will both send the message, "Hello, world!" and set the variable `initialized` to the string value `'yes'`.
+
 # Bugs and Feature Requests
 
 This functionality is brand new, so if you spot a bug, please let me know by filing a [new issue](https://github.com/ArkaneMoose/BotBot/issues/new) on GitHub.
