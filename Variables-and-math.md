@@ -115,11 +115,11 @@ If you find a way to "break out" and access something you should not be able to 
 As of v0.5.2, BotBot has an initialization trigger that gives your bot a chance to initialize variables when it starts up. This initialization trigger is the invalid regular expression `(+init)`, which is special-cased in the BotBot code to run on the bot's creation.
 
 For example:
-* `(+init) -> Hello, world!`
+* `(+init) -> Hello, world!`  
   When the bot is created, it will send the message, "Hello, world!"
-* `(+init) -> !var initialized = yes`
+* `(+init) -> !var initialized = yes`  
   When the bot is created, it will set the variable `initialized` to the string value `'yes'`.
-* `(+init) -> {Hello\, world!, !var initialized = yes}`
+* `(+init) -> {Hello\, world!, !var initialized = yes}`  
   When the bot is created, it will both send the message, "Hello, world!" and set the variable `initialized` to the string value `'yes'`.
 
 # Bugs and Feature Requests
