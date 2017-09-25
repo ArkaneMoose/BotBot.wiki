@@ -28,6 +28,8 @@ For example, a response string of `[Lorem, ipsum\, dolor]` would reply with eith
 
 # Special tokens
 
+**Special tokens are deprecated in favor of [variables](Variables-and-math#predefined-variables).** Instead of `(sender)` etc. use `${sender}`; instead of `(@sender)` use `${atsender}`.
+
 If you use the token `(sender)` in the response, it will be replaced with the username of the person who sent the message to which your bot is currently replying.  
 For example, if user "my hands are typing words" sends a message that triggers a bot who is coded to respond with `(sender)`, that bot will reply with the message, "my hands are typing words".
 
