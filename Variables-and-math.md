@@ -45,7 +45,7 @@ This uses the new-style variable syntax, as in `${1 + 2}`, and is quite powerful
 
 You can use the following Python features to construct a dynamic math expression.
 
-## Variables
+## Predefined variables
 
 Please note that most variables are strings, and so must be converted to numeric types using functions like `int(x)` or `float(x)` to be used as numbers. The result of a `${math}` expression is converted to a string automatically.
 
