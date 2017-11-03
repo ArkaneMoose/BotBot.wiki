@@ -44,6 +44,12 @@ Other special tokens include:
 - `(uptime)`: How long the bot has been running.
 - `(uuid)`: The bot's UUID, used for identifying the bot on the BotBot server.
 
+# Staying In-Thread
+
+Sometimes you might want a bot to reply in the same thread, rather than replying directly (and thereby creating a new thread). You can do this by putting `!inline` in front of your message. 
+
+For example, `i hate threads -> !inline yeah, me too!` will always reply in the same thread (or top-level, if the original message was top-level)
+
 # Inter-bot communication
 
 Bots can silently communicate with each other, even through different rooms, using inter-bot communication. This is done by having your bot send a message with the syntax, `!to @DestinationBotName &destinationroomname Lorem ipsum`.  
