@@ -8,15 +8,15 @@ BotBot's regexes are case-insensitive. This means that, for example, a regex `fo
 
 Here are some basic tokens you can use in your regexes.
 
-- `.`: Matches any character.
+- `.`: Matches any character except a newline.
 - `?`: Makes the previous token optional.
 - `*`: Matches the previous token zero or more times.
 - `+`: Matches the previous token one or more times.
 - `(red|green|blue)`: Matches any of the options separated by the pipe character `|`; in this case, the options are "red", "green", and "blue".
 - `[abc]`: Matches one of the characters between the brackets `[]`; in this case, it will match one of "a", "b", or "c".
 - `[^abc]`: Matches any character not between the brackets `[]` (excluding the caret `^`); in this case, it will match any character but "a", "b", or "c".
-- `^`: Matches the beginning of a line.
-- `$`: Matches the end of a line.
+- `^`: Matches the beginning of a message.
+- `$`: Matches the end of a message.
 - `\`: If followed by a special character, causes that character to be treated as a plaintext token.
 
 # More info
