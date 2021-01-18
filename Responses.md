@@ -48,7 +48,7 @@ Other special tokens include:
 
 Sometimes you might want a bot to reply in the same thread, rather than replying directly (and thereby creating a new thread). You can do this by putting `!inline` in front of your message. 
 
-For example, `i hate threads -> !inline yeah, me too!` will always reply in the same thread (or top-level, if the original message was top-level)
+For example, `i hate threads -> !inline yeah, me too!` will always reply in the same thread (unless the original message was top-level, in which case it will reply as normal)
 
 # Inter-bot communication
 
