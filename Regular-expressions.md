@@ -25,7 +25,7 @@ A comprehensive tutorial and reference at [regular-expressions.info](http://www.
 
 The developers of BotBot are not affiliated with regular-expressions.info in any way.
 
-Additionally, the Python documentation [here](https://docs.python.org/3/library/re.html) should provide the most accurate reference for the regex engine used in BotBot.
+Additionally, the [Python regex documentation](https://docs.python.org/3/library/re.html) should provide the most accurate reference for the regex engine used in BotBot.
 
 # Technical details
 
