@@ -85,5 +85,7 @@ This nickname *can* contain spaces, as opposed to the nickname used when creatin
 **Do not use the @-mention syntax for the `!nick` command.**  
 To change a bot's name to "TestBot", that bot must send `!nick TestBot`, **not** `!nick @TestBot`.
 
+If the nick is longer than 36 characters, or otherwise rejected by the server, then the nick change will silently fail.
+
 Note that if the nickname of a bot is changed in this way, BotBot system commands will use the nickname set by this command rather than the nickname that the bot initially used.  
 For example, if a bot is created with the nickname "OldNickname", but it sends the command `!nick New Nickname` to change its name to "New Nickname", the bot must be killed with the command `!kill @NewNickname`.
