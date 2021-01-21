@@ -62,7 +62,7 @@ Variable name  | Description
 `atcreator`    | Alias for `@creator`.
 `room`         | The room in which the trigger message was sent, without the preceding ampersand `&`.
 `uptimeutc`    | The time at which the bot started listening for messages, as a UTC timestamp.
-`uptime`       | The amount of time for which the bot has up, in days, hours, minutes, and seconds.
+`uptime`       | The amount of time for which the bot has been up, in days, hours, minutes, and seconds.
 `uuid`         | The unique identifier for the bot, assigned at creation of the bot.
 `variables`    | A `dict` containing all variables; useful for referring to variables with unusual names.
 `groups`       | A `list` of capturing groups in the regex. `groups[0]` refers to the whole match.
@@ -87,6 +87,7 @@ Function signature | Description
 `to_json(object)`  | Returns the JSON string representation of `object`.
 `from_json(json)`  | Returns the evaluated form of the JSON-encoded string `json`.
 `mention(name)`    | Returns an @-mention for the given nickname.
+`unwhitespace(s)`  | Returns the string `s` with each whitespace character replaced by an underscore.
 
 ## Errors
 
