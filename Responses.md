@@ -21,7 +21,7 @@ This has two possible responses:
 - There is a 50% chance that the bot will respond with the messages "Lorem dolor sit" and "Lorem dolor amet".
   These messages come from the concatenation of "Lorem " with "dolor {sit, amet}", which gets expanded to two messages, "dolor sit" and "dolor amet". "Lorem " is prepended to both "dolor sit" and "dolor amet", resulting in the two messages named above.
 
-Don't worry if this is a little confusing; some experimentation with BotBot in [Euphoria](https://euphoria.io/room/bots/) will help you learn the syntax.
+Don't worry if this is a little confusing; some experimentation with BotBot in [Euphoria](https://euphoria.leet.nu/room/bots/) will help you learn the syntax.
 
 To escape a character that would normally be treated as a special character by BotBot, precede it with a backslash `\` to keep it from being interpreted as a special character.  
 For example, a response string of `[Lorem, ipsum\, dolor]` would reply with either "Lorem" or "ipsum, dolor" because the comma was preceded with a backslash to keep it from being treated as a separator.
@@ -89,3 +89,24 @@ If the nick is longer than 36 characters, or otherwise rejected by the server, t
 
 Note that if the nickname of a bot is changed in this way, BotBot system commands will use the nickname set by this command rather than the nickname that the bot initially used.  
 For example, if a bot is created with the nickname "OldNickname", but it sends the command `!nick New Nickname` to change its name to "New Nickname", the bot must be killed with the command `!kill @NewNickname`.
+
+# Variables
+
+To set a variable, use either of the following two formats:
+
+```
+!var name = value
+!var name value
+```
+
+The first format is recommended for readability and to reduce ambiguity. The name can be any string of nonzero length consisting entirely of non-whitespace characters. The value can be any string starting with a non-whitespace character. (Note that trailing whitespace is **not** trimmed from the value)
+
+To delete a variable, do:
+
+```
+!delvar name
+```
+
+To delete all variables except the built-in/predefined ones, you can use `!resetvars`. This is rarely useful.
+
+See [[Variables and Math]] for more information on usage.
