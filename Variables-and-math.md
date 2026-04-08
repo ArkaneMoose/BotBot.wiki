@@ -89,6 +89,8 @@ Function signature | Description
 `mention(name)`    | Returns an @-mention for the given nickname.
 `unwhitespace(s)`  | Returns the string `s` with each whitespace character replaced by an underscore.
 
+You can also use create [dict](https://docs.python.org/3/library/stdtypes.html#dict), [list](https://docs.python.org/3/library/stdtypes.html#list), [tuple](https://docs.python.org/3/library/stdtypes.html#tuple), and [set](https://docs.python.org/3/library/stdtypes.html#set) objects in a multitude of ways: literal syntax, type constructor, and comprehension. See the preceding links to the documentation for more information.
+
 ## Errors
 
 If an error occurs in a `${math}` expression, the whole expression will be replaced with an error description in the following format:
