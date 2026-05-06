@@ -2,10 +2,12 @@
 
 Bots created with BotBot have a few features that are supported out-of-the-box.
 
-Bots created with BotBot respond to the following commands, but their responses can be overridden by creating a [[statement|Syntax]] that responds to these commands with a different response.
+Bots created with @BotBot will automatically comply with [Euphoria bot standards](https://github.com/jedevc/botrulez/blob/master/README.md), respond to the following commands, unless their responses are overridden by creating a [[statement|Syntax]] that responds to these commands with a different response.
+
 - `!ping`
 - `!ping @BotName`
 - `!help @BotName`
+- `!uptime @BotName`
 
 Bots created with BotBot are forced to respond to the following commands in a specific way.
 - `!pause @BotName`: Puts the bot into an inactive state where it does not respond to triggers until the `!restore @BotName` command is used.
