@@ -18,4 +18,4 @@ Bots can become spammy, either intentionally or unintentionally, and end up hind
 - Bots may not interact with @BotBot.
 - Bots may not send the `!ping` command.
 - Bots may not `!restore`, `!pause`, or `!kill` other bots.
-- Bots that are triggered more than 5 times in 3 seconds are automatically paused.
+- Bots that are triggered more than 10 times in 5 seconds are automatically paused.
