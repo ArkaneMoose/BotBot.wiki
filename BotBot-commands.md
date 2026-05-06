@@ -1,6 +1,6 @@
 # Botbot commands 
 BotBot supports a set of commands accessable by all euphoria users, mainly used for maintenance.
-- `!createbot`: Creates a bot. See the [["Syntax" page|Syntax]] for details.
+- `!createbot`: Creates a bot. See the [["Syntax" page|Syntax]] for details and [this](https://github.com/ArkaneMoose/BotBot/wiki/Syntax/_edit#examples) for examples.
 - `!list @BotBot`: Lists all bots created with BotBot.
 - `!sendbot &roomname @BotName`: Sends the bot with @BotName to &roomname. If there are multiple bots with name @BotName, you will be prompted to choose the one you want to send.
 - `!killall @BotBot`: Kills all bots created with BotBot.
