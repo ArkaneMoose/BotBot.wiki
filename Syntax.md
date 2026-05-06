@@ -1,13 +1,13 @@
 All BotBot code should follow this format.
 
 ***
-BotBot code must be preceded by a short header consisting of the following:  
+BotBot code _must_ be preceded by a short header consisting of the following:  
 `!createbot &roomname @BotName`  
 This will create a bot with the name BotName (capped to 36 characters and cannot include spaces) in the room &roomname that is subject to the [[bot specifications|Bot specifications]].
 &roomname may be omitted to create a bot in the room in which BotBot is located.
 
 ***
-BotBot code is made up of *statements* separated by semicolons `;`.  
+BotBot code is made up of *statements* **separated by semicolons `;`**.  
 Statements are composed of a *[[regular expression|Regular expressions]]* (also known as a *regex*), followed by an arrow `->`, followed by a *[[response|Responses]]*.
 
 BotBot is tolerant with whitespace. You may include any amount of whitespace before and after arrows and after semicolons, and BotBot will ignore it.
@@ -22,4 +22,5 @@ BotBot is tolerant with whitespace. You may include any amount of whitespace bef
 ^hi$ -> Hi, there.;
 ^hello$ -> Hello, there.
 ```
-*Respond to any message matching exactly "hi" with "Hi, there." and to any message matching exactly "hello" with "Hello, there."*
+*Respond to any message matching exactly "hi" with "Hi, there." and to any message matching exactly "hello" with "Hello, there."* 
+###### _It is not suggested to make bots like this as they are generally considered spammy_
