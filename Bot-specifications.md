@@ -2,7 +2,7 @@
 
 Bots created with BotBot have a few features that are supported out-of-the-box.
 
-Bots created with @BotBot will automatically comply with [Euphoria bot standards](https://github.com/jedevc/botrulez/blob/master/README.md), respond to the following commands, unless their responses are overridden by creating a [[statement|Syntax]] that responds to these commands with a different response.
+Bots created with @BotBot will automatically respond to the following [standard Botrulez commands](https://github.com/jedevc/botrulez/blob/master/README.md#standard-commands), unless their responses are overridden by creating a [[statement|Syntax]] that responds to these commands with a different response.
 
 - `!ping`
 - `!ping @BotName`
