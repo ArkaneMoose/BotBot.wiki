@@ -1,6 +1,6 @@
 Welcome to the BotBot wiki! 
 
-BotBot is a bot written by @myhandsaretypingwords(now maintained by @JRF) that can be used to create other bots using its programming language which is based on a system of regexes. This wiki exists to help you get started with BotBot and hopefully inspire you with some examples.
+BotBot is a bot written by @myhandsaretypingwords (currently maintained by @JRF) that can be used to create other bots using its programming language which is based on a system of regexes. This wiki exists to help you get started with BotBot and hopefully inspire you with some examples.
 
 ***
 When you use BotBot you must be aware of a couple of things. 
@@ -14,7 +14,7 @@ If you feel that BotBot cannot do some of the things that you need or that the l
 ***
 Get started with BotBot by taking a look at the [[syntax|Syntax]].
 
-I encourage you to play around with BotBot on [Euphoria's bots room](https://euphoria.io/room/bots/) as you read through this wiki in order to gain experience with its features.
+I encourage you to play around with BotBot on [Euphoria's bots room](https://euphoria.leet.nu/room/bots/) as you read through this wiki in order to gain experience with its features.
 
 ***
 To find out about the commands used to control BotBot, take a look at the [[BotBot commands]].
