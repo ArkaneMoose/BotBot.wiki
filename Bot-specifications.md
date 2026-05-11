@@ -6,6 +6,7 @@ Bots created with @BotBot will automatically respond to the following [standard 
 
 - `!ping`
 - `!ping @BotName`
+- `!help`
 - `!help @BotName`
 - `!uptime @BotName`
 
