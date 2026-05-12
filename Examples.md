@@ -1,5 +1,5 @@
 This page gives examples of working "source code" of bots made from Botbot.
----
+
 # Examples
 #### exampleBot
     !createbot &test @exampleBot
