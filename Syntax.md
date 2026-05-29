@@ -22,6 +22,8 @@ BotBot is tolerant with whitespace. You may include any amount of whitespace bef
 ^hi$ -> Hi, there.;
 ^hello$ -> Hello, there.
 ```
-*Respond to any message matching exactly "hi" with "Hi, there." and to any message matching exactly "hello" with "Hello, there."* 
+*Respond to any message matching exactly "hi" with "Hi, there." and to any message matching exactly "hello" with "Hello, there."*
+ 
+**NOTE:** the semicolons seperating responses!
 
 (_It is not suggested to actually make bots like this as they are generally considered quite spammy_)
