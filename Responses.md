@@ -26,6 +26,19 @@ Don't worry if this is a little confusing; some experimentation with BotBot in [
 To escape a character that would normally be treated as a special character by BotBot, precede it with a backslash `\` to keep it from being interpreted as a special character.  
 For example, a response string of `[Lorem, ipsum\, dolor]` would reply with either "Lorem" or "ipsum, dolor" because the comma was preceded with a backslash to keep it from being treated as a separator.
 
+# Backreferences
+
+Within the text of a response, you can also use a backreference to insert the contents of capturing groups from your rule's [[regex|Regular expressions]] trigger. A backreference looks like backslash followed by a number, e.g. `\1` refers to the first group, `\2` the second, and so on.
+
+For example, the following rule will reply with "mary had a little lamb, little lamb, little lamb" when triggered.
+```
+(mary had a (little lamb)) -> \1, \2, \2;
+```
+
+There is no limit on how high the backreferences go, so you could use `\11` to insert the eleventh group, `\101` to insert the one hundred and first, etc, assuming you have that many groups (but please don't actually use that many!) Backreferences are only replaced if they exist, so e.g. for `(no) -> \11; one -> \11;` the reply to "no" would be "no1", and "\\11" would be the reply to "one".
+
+Also, if you are familiar with regex, you might think that `\0` inserts the contents of the whole regex match -- it does not, unfortunately. You can however use `${groups[0]}` to the same effect.
+
 # Special tokens
 
 **Special tokens are deprecated in favor of [variables](Variables-and-math#predefined-variables).** Instead of `(sender)` etc. use `${sender}`; instead of `(@sender)` use `${atsender}`.
