@@ -21,9 +21,9 @@ Here are some basic tokens you can use in your regexes.
 
 # More info
 
-A comprehensive tutorial and reference at [regular-expressions.info](http://www.regular-expressions.info/).
+A comprehensive tutorial and reference at [regular-expressions.info](http://www.regular-expressions.info/). You may also find this [preconfigured Regex101 link](https://regex101.com/?regex=&testString=&flags=i&flavor=python&delimiter=%27%27%27) to be a helpful aid in testing, understanding, and debugging your regex triggers.
 
-The developers of BotBot are not affiliated with regular-expressions.info in any way.
+The developers of BotBot are not affiliated with regular-expressions.info or regex101.com in any way.
 
 Additionally, the [Python regex documentation](https://docs.python.org/3/library/re.html) should provide the most accurate reference for the regex engine used in BotBot.
 
