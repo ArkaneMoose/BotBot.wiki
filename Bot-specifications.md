@@ -20,5 +20,5 @@ Bots created with BotBot are forced to respond to the following commands in a sp
 Bots can become spammy, either intentionally or unintentionally, and end up hindering conversation in Euphoria. To prevent this, bots created with BotBot have certain restrictions.
 - Bots may not interact with @BotBot.
 - Bots may not send the `!ping` command.
-- Bots may not `!restore`, `!pause`, or `!kill` other bots.
+- Bots may not `!restore`, `!pause`, or `!kill` other bots. (As of the current version, this can be bypassed using the (!to)[https://github.com/ArkaneMoose/BotBot/wiki/Responses#inter-bot-communication] command)
 - Bots that are triggered more than 10 times in 5 seconds are automatically paused.
