@@ -31,7 +31,7 @@ In **v0.5**, this has been dropped in favor of math operations, which should all
 
 In **v0.4**, nonexistent variables (using the new-style syntax) were replaced with `''` (the empty string).
 
-In **v0.5**, nonexistent variables cause an error, and are replaced with `[Error: simpleeval.NameNotDefined: 'variable_name' is not defined for expression 'variable_name']`. To avoid this error, use the math operations introduced in v0.5 to check for existence of the variable.
+In **v0.5**, nonexistent variables cause an error, and are replaced with `[Error: simpleeval.NameNotDefined: 'variable_name' is not defined for expression 'variable_name']`. To avoid this error, see (Errors)[https://github.com/ArkaneMoose/BotBot/wiki/Variables-and-math#errors] to check for existence of the variable.
 
 # Math
 
