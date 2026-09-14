@@ -64,7 +64,7 @@ Variable name  | Description
 `uptimeutc`    | The time at which the bot started listening for messages, as a UTC timestamp.
 `uptime`       | The amount of time for which the bot has been up, in days, hours, minutes, and seconds.
 `uuid`         | The unique identifier for the bot, assigned at creation of the bot.
-`variables`    | A `dict` containing all variables; useful for referring to variables with unusual names.
+`variables`    | A `dict` containing all variables; useful for referring to variables with unusual names; note that all variables are Strings and have to be hydrated using an eval() first to get an object
 `groups`       | A `list` of capturing groups in the regex. `groups[0]` refers to the whole match.
 User variables | Any variables by the bot created with the `!var` command, as strings.
 
