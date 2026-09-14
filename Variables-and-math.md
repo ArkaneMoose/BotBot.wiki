@@ -31,7 +31,7 @@ In **v0.5**, this has been dropped in favor of math operations, which should all
 
 In **v0.4**, nonexistent variables (using the new-style syntax) were replaced with `''` (the empty string).
 
-In **v0.5**, nonexistent variables cause an error, and are replaced with `[Error: simpleeval.NameNotDefined: 'variable_name' is not defined for expression 'variable_name']`. To avoid this error, see (Errors)[https://github.com/ArkaneMoose/BotBot/wiki/Variables-and-math#errors] to check for existence of the variable.
+In **v0.5**, nonexistent variables cause an error, and are replaced with `[Error: simpleeval.NameNotDefined: 'variable_name' is not defined for expression 'variable_name']`. To avoid this error, see [Errors](https://github.com/ArkaneMoose/BotBot/wiki/Variables-and-math#errors) to check for existence of the variable.
 
 # Math
 
@@ -43,7 +43,7 @@ This uses the new-style variable syntax, as in `${1 + 2}`, and is quite powerful
 
 **Also note:** If a closing curly bracket `}` or backslash `\` is used in your expression, it must be escaped with a backslash, as in `\}` or `\\`.
 
-**Also note:**In the current version, variables can't be created or updated from *within* Python ${interpolations}, only with !var command. Any update to variables gets wiped after code is finished. Use "!var <name> ${<math/code>}" to update variables when running.
+**Also note:** In the current version, variables can't be created or updated from *within* Python ${interpolations}, only with !var command. Any update to variables gets wiped after code is finished. Use "!var <name> ${<math/code>}" to update variables when running.
 
 You can use the following Python features to construct a dynamic math expression.
 
